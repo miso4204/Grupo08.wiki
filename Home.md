@@ -15,6 +15,7 @@ En el momento del registro de un usuario administrador se le preguntará si dese
 * Módulo de ofertas especiales
 * Administración Moneda
 * Reportes
+* Módulo de Social Network
 
 # Cliente iOS
 
@@ -31,6 +32,7 @@ El cliente de Android le permitirá a los usuarios:
 
 * Login
 * Crear productos
+* Administración Moneda
 
 # Backend
 
