@@ -13,7 +13,6 @@ Esta interfaz le permitirá a los clientes:
 En el momento del registro de un usuario administrador se le preguntará si desea habilitar para su producto las siguientes opciones: 
 
 * Módulo de ofertas especiales
-* Módulo de Social Network
 * Administración Moneda
 * Reportes
 
@@ -24,6 +23,7 @@ El cliente de iOS tendrá las siguientes características:
 * Display de productos
 * Búsquedas de productos
 * Módulo de pagos
+* Módulo de Social Network
 
 # Cliente Android
 
